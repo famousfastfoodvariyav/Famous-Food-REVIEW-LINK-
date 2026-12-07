@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17120f">
+  <meta name="description" content="Famous Fast Food Variyav customer feedback and review helper.">
+  <title>Famous Fast Food Variyav | Customer Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand-mark">FF</div>
+    <div>
+      <p class="eyebrow">FRESH • FAST • TASTY</p>
+      <h1>FAMOUS FAST FOOD <span>VARIYAV</span></h1>
+      <p class="sub">Your feedback helps us serve you better.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THANK YOU FOR VISITING</p>
+        <h2>How was your<br><em>food experience?</em></h2>
+        <p>Share your honest experience with us. You can create a review draft using your own words and post it on Google if you wish.</p>
+      </div>
+      <div class="food-art" aria-hidden="true"><span>🍔</span><span>🍟</span><span>🥤</span></div>
+    </section>
+
+    <section class="panel" aria-labelledby="form-title">
+      <div class="section-head">
+        <div><p class="eyebrow">CUSTOMER FEEDBACK</p><h2 id="form-title">Write your review</h2></div>
+        <span class="pill">Your words, your choice</span>
+      </div>
+
+      <form id="reviewForm">
+        <label for="customerName">Your name</label>
+        <input id="customerName" name="customerName" type="text" maxlength="60" placeholder="Enter your name" required>
+
+        <fieldset>
+          <legend>Your rating</legend>
+          <div class="stars" role="radiogroup" aria-label="Rating">
+            <input type="radio" name="rating" id="r5" value="5" checked><label for="r5" title="5 stars">★</label>
+            <input type="radio" name="rating" id="r4" value="4"><label for="r4" title="4 stars">★</label>
+            <input type="radio" name="rating" id="r3" value="3"><label for="r3" title="3 stars">★</label>
+            <input type="radio" name="rating" id="r2" value="2"><label for="r2" title="2 stars">★</label>
+            <input type="radio" name="rating" id="r1" value="1"><label for="r1" title="1 star">★</label>
+          </div>
+          <p class="hint">Choose the rating that honestly matches your visit.</p>
+        </fieldset>
+
+        <label for="experience">What was your experience? <span class="optional">(select any that apply)</span></label>
+        <div class="chips">
+          <label><input type="checkbox" name="experience" value="the taste of the food"> <span>Food taste</span></label>
+          <label><input type="checkbox" name="experience" value="the freshness of the food"> <span>Freshness</span></label>
+          <label><input type="checkbox" name="experience" value="the service"> <span>Service</span></label>
+          <label><input type="checkbox" name="experience" value="the cleanliness"> <span>Cleanliness</span></label>
+          <label><input type="checkbox" name="experience" value="the value for money"> <span>Value</span></label>
+          <label><input type="checkbox" name="experience" value="the portion size"> <span>Portion size</span></label>
+        </div>
+
+        <label for="details">Add a detail in your own words <span class="optional">(optional)</span></label>
+        <textarea id="details" rows="3" maxlength="350" placeholder="For example: I ordered a veg sandwich and liked the spicy chutney."></textarea>
+
+        <label for="language">Draft language</label>
+        <select id="language">
+          <option value="en">English</option>
+          <option value="gu">ગુજરાતી</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+
+        <button class="primary" type="submit">Create my review draft <span>↗</span></button>
+      </form>
+
+      <div id="draftBox" class="draft-box" hidden aria-live="polite">
+        <div class="draft-title"><h3>Your review draft</h3><span id="ratingLabel"></span></div>
+        <p id="draftText"></p>
+        <div class="draft-actions">
+          <button type="button" class="secondary" id="copyBtn">Copy draft</button>
+          <a class="primary link-button" id="googleBtn" href="https://g.page/r/CcZrsGHnyxVFEBM/review" target="_blank" rel="noopener">Continue to Google Reviews ↗</a>
+        </div>
+        <p class="fine">Please read and edit the draft so it accurately reflects your own visit. Only post a review if these are your genuine views. Your name and rating are not submitted automatically.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div><p class="eyebrow">NEED HELP?</p><h2>We're happy to hear from you.</h2><p>Questions or suggestions? Contact Famous Fast Food Variyav directly.</p></div>
+      <div class="contact-actions">
+        <a href="https://wa.me/918469274422" target="_blank" rel="noopener" class="contact-link"> <span>☏</span> WhatsApp us</a>
+        <a href="tel:+918469274422" class="contact-link"><span>☎</span> Call +91 8469274422</a>
+      </div>
+    </section>
+
+    <section class="business">
+      <h2>FAMOUS FAST FOOD VARIYAV</h2>
+      <p>Fast Food</p>
+      <p>Rivanta Garden City, Nr. DD Sport Circle, Chhaprabhatha, Ganeshpura, Amroli</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Famous Fast Food Variyav · Thank you for your feedback.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
